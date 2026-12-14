@@ -1,0 +1,7 @@
+.cursor
+node_modules
+dist
+*.local
+.DS_Store
+.git-sha256-backup
+.git-sha256-old
