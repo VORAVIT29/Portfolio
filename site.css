@@ -753,9 +753,6 @@ html {
   background: #07060b;
   --scroll: 0;
 }
-body.is-loading {
-  overflow: hidden;
-}
 #stars {
   position: fixed;
   inset: 0;
@@ -810,61 +807,6 @@ body.is-loading {
 .to-top.is-on {
   opacity: 1;
   pointer-events: auto;
-}
-#preloader {
-  position: fixed;
-  inset: 0;
-  z-index: 40;
-  display: grid;
-  place-items: center;
-  background: #07060b;
-  color: rgba(246, 239, 226, 0.72);
-  text-align: center;
-  transition: opacity 700ms cubic-bezier(0.22, 1, 0.36, 1), visibility 0s linear 700ms;
-}
-#preloader.is-done {
-  opacity: 0;
-  visibility: hidden;
-  pointer-events: none;
-}
-#preCount, #preStatus {
-  position: absolute;
-  left: 50%;
-  transform: translateX(-50%);
-  font-size: 0.75rem;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-}
-#preCount {
-  bottom: 3.2rem;
-  font-variant-numeric: tabular-nums;
-}
-#preStatus {
-  bottom: 1.5rem;
-}
-.preloader__title {
-  font-size: clamp(2rem, 6vw, 3.5rem);
-  color: #f6efe2;
-  letter-spacing: -0.03em;
-}
-#enterBtn {
-  position: absolute;
-  left: 50%;
-  top: calc(50% + 5.5rem);
-  transform: translateX(-50%);
-  border: 1px solid rgba(246, 239, 226, 0.45);
-  padding: 0.85rem 2rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  opacity: 0;
-  pointer-events: none;
-}
-#preloader.is-ready #enterBtn {
-  opacity: 1;
-  pointer-events: auto;
-}
-#preloader.is-ready #preCount, #preloader.is-ready #preStatus {
-  opacity: 0;
 }
 .orrey {
   position: relative;

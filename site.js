@@ -1,7 +1,3 @@
-const PRE = {
-  th: ["กำลังขึ้น", "โคจร", "พร้อม"],
-  en: ["Rising", "Orbiting", "Ready"],
-};
 const KEY = "portfolio-lang";
 const ORBITS = 5;
 
@@ -9,7 +5,6 @@ const app = document.querySelector("#app");
 if (!app) throw new Error("#app not found");
 
 let lang = getLang();
-let entered = false;
 let stopSolar = () => {};
 let stopChrome = () => {};
 const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -43,15 +38,6 @@ function mount() {
   app.innerHTML = tpl.innerHTML;
   stopSolar = mountSolar(reduceMotion);
   bindChrome();
-  const pre = app.querySelector("#preloader");
-  if (entered && pre) {
-    pre.classList.add("is-done");
-    document.body.classList.remove("is-loading");
-    return;
-  }
-  runPreloader(PRE[lang], reduceMotion, () => {
-    entered = true;
-  });
 }
 
 function bindChrome() {
@@ -121,40 +107,4 @@ function mountSolar(reduceMotion) {
     window.removeEventListener("resize", resize);
     window.removeEventListener("scroll", onScroll);
   };
-}
-
-function runPreloader(status, reduceMotion, onEnter) {
-  const pre = app.querySelector("#preloader");
-  const count = app.querySelector("#preCount");
-  const word = app.querySelector("#preStatus");
-  const enter = app.querySelector("#enterBtn");
-  if (!pre || !count || !word || !enter) return;
-
-  document.body.classList.add("is-loading");
-  if (reduceMotion) {
-    count.textContent = "100";
-    word.textContent = status[2];
-    pre.classList.add("is-ready");
-  } else {
-    const start = performance.now();
-    const tick = (now) => {
-      const n = Math.min(100, Math.floor(((now - start) / 1600) * 100));
-      count.textContent = String(n).padStart(3, "0");
-      word.textContent = n < 34 ? status[0] : n < 90 ? status[1] : status[2];
-      pre.style.setProperty("--load", String(n));
-      if (n < 100) requestAnimationFrame(tick);
-      else pre.classList.add("is-ready");
-    };
-    requestAnimationFrame(tick);
-  }
-
-  enter.addEventListener(
-    "click",
-    () => {
-      pre.classList.add("is-done");
-      document.body.classList.remove("is-loading");
-      onEnter();
-    },
-    { once: true },
-  );
 }
