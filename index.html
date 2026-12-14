@@ -8,9 +8,633 @@
       content="Voravit Saenmo — Full Stack Developer. Angular, Spring Boot, healthcare systems."
     />
     <title>Voravit Saenmo | Full Stack Developer</title>
+    <link rel="stylesheet" href="site.css" />
   </head>
   <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.ts"></script>
+    <div id="app"><div class="solar min-h-dvh">
+    <canvas id="stars" aria-hidden="true"></canvas>
+    <div id="preloader" role="status" aria-live="polite">
+      <p class="preloader__title">วรวิช แสนโม่</p>
+      <p id="preCount">000</p>
+      <p id="preStatus">กำลังขึ้น</p>
+      <button type="button" id="enterBtn">เข้าชม</button>
+    </div>
+    
+    <header class="sticky top-0 z-20 border-b border-amber-100/10 bg-[#0c0a09] shadow-sm">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="header-row flex flex-wrap items-center justify-between gap-3 py-3">
+          <a href="#hero" class="text-base font-semibold text-amber-300 sm:text-lg">วรวิช แสนโม่</a>
+          <div class="flex items-center gap-2">
+            <button type="button" data-lang-toggle class="rounded-md border border-amber-100/30 px-3 py-1.5 text-xs font-medium text-amber-50 hover:bg-amber-50/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-amber-300" aria-label="Switch to English">
+              EN
+            </button>
+            <a href="Voravit_Saenmo_Cv.pdf" download class="inline-flex items-center justify-center rounded-md bg-amber-500 px-4 py-2.5 text-sm font-semibold text-stone-950 shadow-sm hover:bg-amber-400 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-300">ดาวน์โหลด CV</a>
+          </div>
+        </div>
+        <nav class="flex flex-wrap items-center gap-x-4 gap-y-2 border-t border-amber-100/10 py-2.5 text-sm text-amber-50/80" aria-label="Primary">
+          <a class="hover:text-amber-200" href="#experience">ประสบการณ์</a>
+          <a class="hover:text-amber-200" href="#skills">ทักษะ</a>
+          <a class="hover:text-amber-200" href="#education">การศึกษา</a>
+          <a class="hover:text-amber-200" href="#about">เกี่ยวกับ</a>
+        </nav>
+      </div>
+    </header>
+    
+    <div id="contact" class="border-b border-amber-100/10 bg-black/30">
+      <div class="mx-auto flex max-w-6xl flex-wrap items-center gap-x-5 gap-y-2 px-4 py-2.5 text-sm sm:px-6">
+        <span class="font-semibold text-amber-50">ติดต่อ:</span>
+        <a href="tel:0955429345" class="text-amber-300 hover:text-amber-100 underline-offset-2 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm">095-542-9345</a>
+        <a href="mailto:voravit.saenmo@gmail.com" class="text-amber-300 hover:text-amber-100 underline-offset-2 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm max-w-full truncate sm:max-w-none sm:whitespace-normal">voravit.saenmo@gmail.com</a>
+        <a href="https://github.com/VORAVIT29" target="_blank" rel="noopener noreferrer" class="text-amber-300 hover:text-amber-100 underline-offset-2 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm hidden truncate sm:inline">github.com/VORAVIT29</a>
+      </div>
+    </div>
+
+    <main class="relative z-10 mx-auto max-w-6xl space-y-16 px-4 pb-8 pt-6 sm:px-6 sm:pb-12 sm:pt-8">
+      
+      <section id="hero" class="scroll-mt-36 sm:scroll-mt-32 relative grid items-center gap-8 overflow-hidden py-8 sm:grid-cols-2 sm:py-14">
+        <div class="relative z-10 max-w-xl space-y-4">
+          <p class="text-xs font-medium uppercase tracking-[0.2em] text-amber-200/80">Full Stack Developer</p>
+          <h1 class="text-4xl font-semibold tracking-tight text-amber-50 sm:text-6xl">วรวิช แสนโม่</h1>
+          <p class="text-amber-100/70">นนทบุรี, กรุงเทพฯ</p>
+          
+          <p class="flex flex-wrap gap-x-4 gap-y-1 pt-1 text-sm text-amber-100/80">
+            <a href="tel:0955429345" class="underline-offset-2 hover:text-amber-50 hover:underline">095-542-9345</a>
+            <a href="mailto:voravit.saenmo@gmail.com" class="underline-offset-2 hover:text-amber-50 hover:underline">voravit.saenmo@gmail.com</a>
+          </p>
+          <div class="flex flex-wrap gap-3 pt-2">
+            <a href="#experience" class="inline-flex items-center justify-center rounded-md bg-amber-500 px-4 py-2.5 text-sm font-semibold text-stone-950 shadow-sm hover:bg-amber-400 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-300">ดูประสบการณ์</a>
+            <a href="Voravit_Saenmo_Cv.pdf" download class="inline-flex items-center justify-center rounded-md border border-amber-200/40 bg-transparent px-4 py-2.5 text-sm font-medium text-amber-50 hover:bg-amber-50/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-300">ดาวน์โหลด CV</a>
+          </div>
+          <p class="text-xs uppercase tracking-widest text-amber-100/50">เลื่อนช้าๆ</p>
+        </div>
+        <div class="orrey" aria-label="หน้าแรก">
+          <div class="orrey-plane">
+            <div class="sun" title="วรวิช แสนโม่"></div>
+            
+        <div class="orbit" style="--i:0"></div>
+        <a class="planet-slot" style="--i:0;--r:50px;--start:14%" data-orbit href="#contact">
+          <span class="planet" style="--ball:#d7d2c8"></span>
+          <span class="planet-name">ติดต่อ</span>
+        </a>
+        <div class="orbit" style="--i:1"></div>
+        <a class="planet-slot" style="--i:1;--r:75px;--start:34%" data-orbit href="#about">
+          <span class="planet" style="--ball:#f3e2b8"></span>
+          <span class="planet-name">เกี่ยวกับ</span>
+        </a>
+        <div class="orbit" style="--i:2"></div>
+        <a class="planet-slot" style="--i:2;--r:100px;--start:54%" data-orbit href="#experience">
+          <span class="planet" style="--ball:#7eb6d6"></span>
+          <span class="planet-name">ประสบการณ์</span>
+        </a>
+        <div class="orbit" style="--i:3"></div>
+        <a class="planet-slot" style="--i:3;--r:125px;--start:74%" data-orbit href="#education">
+          <span class="planet" style="--ball:#e07a5f"></span>
+          <span class="planet-name">การศึกษา</span>
+        </a>
+        <div class="orbit" style="--i:4"></div>
+        <a class="planet-slot" style="--i:4;--r:150px;--start:94%" data-orbit href="#skills">
+          <span class="planet" style="--ball:#e8a317"></span>
+          <span class="planet-name">ทักษะ</span>
+        </a>
+          </div>
+        </div>
+      </section>
+      
+      <section id="experience" class="scroll-mt-36 sm:scroll-mt-32 space-y-6">
+        <div class="flex flex-wrap items-end justify-between gap-2 border-b border-gray-200 pb-3">
+          <h2 class="text-xl font-bold text-gray-900 sm:text-2xl">ประสบการณ์ทำงาน</h2>
+          <span class="text-sm text-gray-500">2 ตำแหน่ง</span>
+        </div>
+        <div class="space-y-4">
+    <article class="rounded-xl border border-gray-200 bg-white p-5 shadow-sm sm:p-6">
+      <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+        <h3 class="text-lg font-semibold text-gray-900"><a href="https://neonetwork-th.com/" target="_blank" rel="noopener noreferrer" class="text-amber-300 hover:text-amber-100 underline-offset-2 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm" title="เว็บไซต์บริษัท">บริษัท นีโอ เน็ตเวิร์ค จำกัด</a></h3>
+        <p class="text-sm font-medium text-orange-600">ส.ค. 2566 – พ.ย. 2569</p>
+      </div>
+      <p class="mt-1 text-sm text-gray-600">โปรแกรมเมอร์ (Full Stack Developer)</p>
+      <div class="mt-4">
+        <p class="mb-2 text-xs font-medium text-gray-700">เทคโนโลยี</p>
+        <div class="flex flex-wrap gap-2"><a href="https://angular.dev/overview" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-gray-700 hover:border-orange-200 hover:bg-orange-50 text-amber-200 hover:text-amber-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm" title="เอกสารอ้างอิง: Angular"><img src="https://cdn.simpleicons.org/angular/DD0031" alt="" width="18" height="18" class="shrink-0 rounded-sm" loading="lazy" decoding="async" title="Angular" /><span class="min-w-0">Angular</span></a><a href="https://spring.io/projects/spring-boot" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-gray-700 hover:border-orange-200 hover:bg-orange-50 text-amber-200 hover:text-amber-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm" title="เอกสารอ้างอิง: Java Spring Boot"><img src="https://cdn.simpleicons.org/springboot/6DB33F" alt="" width="18" height="18" class="shrink-0 rounded-sm" loading="lazy" decoding="async" title="Java Spring Boot" /><span class="min-w-0">Java Spring Boot</span></a><a href="https://dev.mysql.com/doc/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-gray-700 hover:border-orange-200 hover:bg-orange-50 text-amber-200 hover:text-amber-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm" title="เอกสารอ้างอิง: MySQL"><img src="https://cdn.simpleicons.org/mysql/4479A1" alt="" width="18" height="18" class="shrink-0 rounded-sm" loading="lazy" decoding="async" title="MySQL" /><span class="min-w-0">MySQL</span></a><a href="https://community.jaspersoft.com/documentation" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-gray-700 hover:border-orange-200 hover:bg-orange-50 text-amber-200 hover:text-amber-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm" title="เอกสารอ้างอิง: JasperSoft Report"><img src="icons/jaspersoft.png" alt="" width="18" height="18" class="shrink-0 rounded-sm bg-white/90 object-contain" loading="lazy" decoding="async" title="JasperSoft Report" /><span class="min-w-0">JasperSoft Report</span></a></div>
+      </div>
+      <ul class="mt-4 list-disc space-y-2 pl-5 text-sm leading-relaxed text-gray-600">
+        <li>ระบบ OPD — สร้างใหม่ทั้งระบบ 7 โมดูล (คัดกรอง นัดหมาย ปรึกษา ห้องแพทย์ ห้องพยาบาล แล็บ X-ray).</li><li>ระบบ IPD — ดูแลรักษาและพัฒนาฟีเจอร์ตามคำขอผู้ใช้.</li><li>ปรับปรุง SQL ที่ช้า แก้และป้องกันปัญหา N+1 จาก JPA lazy loading.</li><li>สร้างรายงานด้วย JasperSoft Report.</li><li>เพิ่มล็อกอิน ThaID (OAuth 2.0) ทั้ง Spring Boot และ Angular.</li><li>ฐานข้อมูล production: MySQL.</li>
+      </ul>
+    </article>
+    <article class="rounded-xl border border-gray-200 bg-white p-5 shadow-sm sm:p-6">
+      <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+        <h3 class="text-lg font-semibold text-gray-900"><a href="https://www.beryl8.com/en/home" target="_blank" rel="noopener noreferrer" class="text-amber-300 hover:text-amber-100 underline-offset-2 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm" title="เว็บไซต์บริษัท">บริษัท เบริล 8 พลัส จำกัด</a></h3>
+        <p class="text-sm font-medium text-orange-600">ธ.ค. 2565 – พ.ค. 2566</p>
+      </div>
+      <p class="mt-1 text-sm text-gray-600">นักพัฒนาโปรแกรม (ฝึกงาน)</p>
+      <div class="mt-4">
+        <p class="mb-2 text-xs font-medium text-gray-700">เทคโนโลยี</p>
+        <div class="flex flex-wrap gap-2"><a href="https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-gray-700 hover:border-orange-200 hover:bg-orange-50 text-amber-200 hover:text-amber-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm" title="เอกสารอ้างอิง: Apex"><img src="icons/apex.png" alt="" width="18" height="18" class="shrink-0 rounded-sm bg-white/90 object-contain" loading="lazy" decoding="async" title="Apex" /><span class="min-w-0">Apex</span></a><a href="https://developer.salesforce.com/docs/platform/lwc/guide" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-gray-700 hover:border-orange-200 hover:bg-orange-50 text-amber-200 hover:text-amber-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm" title="เอกสารอ้างอิง: Lightning Web Components (LWC)"><img src="icons/lwc.png" alt="" width="18" height="18" class="shrink-0 rounded-sm bg-white/90 object-contain" loading="lazy" decoding="async" title="Lightning Web Components (LWC)" /><span class="min-w-0">Lightning Web Components (LWC)</span></a><a href="https://developer.salesforce.com/docs/atlas.en-us.soql_sosl.meta/soql_sosl/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-gray-700 hover:border-orange-200 hover:bg-orange-50 text-amber-200 hover:text-amber-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm" title="เอกสารอ้างอิง: SOQL"><img src="icons/soql.png" alt="" width="18" height="18" class="shrink-0 rounded-sm bg-white/90 object-contain" loading="lazy" decoding="async" title="SOQL" /><span class="min-w-0">SOQL</span></a><a href="https://www.salesforce.com/products/platform/overview/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-gray-700 hover:border-orange-200 hover:bg-orange-50 text-amber-200 hover:text-amber-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm" title="เอกสารอ้างอิง: Salesforce no-code"><img src="https://cdn.simpleicons.org/salesforce/00A1E0" alt="" width="18" height="18" class="shrink-0 rounded-sm" loading="lazy" decoding="async" title="Salesforce no-code" /><span class="min-w-0">Salesforce no-code</span></a></div>
+      </div>
+      <ul class="mt-4 list-disc space-y-2 pl-5 text-sm leading-relaxed text-gray-600">
+        <li>เข้าร่วมประชุมลูกค้าเพื่อเก็บความต้องการ.</li><li>ออกแบบฟอร์มกรอกข้อมูลบน Salesforce (no-code และ LWC).</li><li>Apex triggers และ scheduled jobs สำหรับงานอัตโนมัติ.</li><li>สร้าง component กรอกข้อมูล แก้บั๊ก filter ในรายงาน.</li><li>ปฏิบัติตาม secure coding และมาตรฐาน Apex testing.</li><li>ทำงานในทีมแบบ Agile.</li>
+      </ul>
+    </article></div>
+      </section>
+      
+      <section id="skills" class="scroll-mt-36 sm:scroll-mt-32 space-y-6">
+        <h2 class="border-b border-gray-200 pb-3 text-xl font-bold text-gray-900 sm:text-2xl">ทักษะ</h2>
+        <div class="rounded-xl border border-gray-200 bg-white px-4 shadow-sm sm:px-6">
+          
+    <div class="grid gap-2 border-b border-gray-100 py-3 sm:grid-cols-[9rem_1fr] sm:items-center sm:gap-6">
+      <h3 class="text-sm font-semibold text-gray-900">Frontend</h3>
+      <div class="min-w-0"><div class="flex flex-wrap gap-2"><a href="https://angular.dev/overview" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-gray-700 hover:border-orange-200 hover:bg-orange-50 text-amber-200 hover:text-amber-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm" title="เอกสารอ้างอิง: Angular"><img src="https://cdn.simpleicons.org/angular/DD0031" alt="" width="18" height="18" class="shrink-0 rounded-sm" loading="lazy" decoding="async" title="Angular" /><span class="min-w-0">Angular</span></a><a href="https://www.typescriptlang.org/docs/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-gray-700 hover:border-orange-200 hover:bg-orange-50 text-amber-200 hover:text-amber-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm" title="เอกสารอ้างอิง: TypeScript"><img src="https://cdn.simpleicons.org/typescript/3178C6" alt="" width="18" height="18" class="shrink-0 rounded-sm" loading="lazy" decoding="async" title="TypeScript" /><span class="min-w-0">TypeScript</span></a><a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-gray-700 hover:border-orange-200 hover:bg-orange-50 text-amber-200 hover:text-amber-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm" title="เอกสารอ้างอิง: HTML"><img src="https://cdn.simpleicons.org/html5/E34F26" alt="" width="18" height="18" class="shrink-0 rounded-sm" loading="lazy" decoding="async" title="HTML" /><span class="min-w-0">HTML</span></a><a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-gray-700 hover:border-orange-200 hover:bg-orange-50 text-amber-200 hover:text-amber-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm" title="เอกสารอ้างอิง: CSS"><img src="https://cdn.simpleicons.org/css3/1572B6" alt="" width="18" height="18" class="shrink-0 rounded-sm" loading="lazy" decoding="async" title="CSS" /><span class="min-w-0">CSS</span></a></div></div>
+    </div>
+    <div class="grid gap-2 border-b border-gray-100 py-3 sm:grid-cols-[9rem_1fr] sm:items-center sm:gap-6">
+      <h3 class="text-sm font-semibold text-gray-900">Backend</h3>
+      <div class="min-w-0"><div class="flex flex-wrap gap-2"><a href="https://developer.mozilla.org/en-US/docs/Glossary/REST" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-gray-700 hover:border-orange-200 hover:bg-orange-50 text-amber-200 hover:text-amber-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm" title="เอกสารอ้างอิง: RESTful API"><img src="https://cdn.simpleicons.org/openapiinitiative/6BA539" alt="" width="18" height="18" class="shrink-0 rounded-sm" loading="lazy" decoding="async" title="RESTful API" /><span class="min-w-0">RESTful API</span></a><a href="https://spring.io/projects/spring-boot" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-gray-700 hover:border-orange-200 hover:bg-orange-50 text-amber-200 hover:text-amber-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm" title="เอกสารอ้างอิง: Java (Spring Boot)"><img src="https://cdn.simpleicons.org/springboot/6DB33F" alt="" width="18" height="18" class="shrink-0 rounded-sm" loading="lazy" decoding="async" title="Java (Spring Boot)" /><span class="min-w-0">Java (Spring Boot)</span></a><a href="https://community.jaspersoft.com/documentation" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-gray-700 hover:border-orange-200 hover:bg-orange-50 text-amber-200 hover:text-amber-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm" title="เอกสารอ้างอิง: JasperSoft Report"><img src="icons/jaspersoft.png" alt="" width="18" height="18" class="shrink-0 rounded-sm bg-white/90 object-contain" loading="lazy" decoding="async" title="JasperSoft Report" /><span class="min-w-0">JasperSoft Report</span></a><a href="https://hibernate.org/orm/documentation/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-gray-700 hover:border-orange-200 hover:bg-orange-50 text-amber-200 hover:text-amber-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm" title="เอกสารอ้างอิง: JPA/Hibernate"><img src="https://cdn.simpleicons.org/hibernate/59666C" alt="" width="18" height="18" class="shrink-0 rounded-sm" loading="lazy" decoding="async" title="JPA/Hibernate" /><span class="min-w-0">JPA/Hibernate</span></a></div></div>
+    </div>
+    <div class="grid gap-2 border-b border-gray-100 py-3 sm:grid-cols-[9rem_1fr] sm:items-center sm:gap-6">
+      <h3 class="text-sm font-semibold text-gray-900">ฐานข้อมูล</h3>
+      <div class="min-w-0"><div class="flex flex-wrap gap-2"><a href="https://dev.mysql.com/doc/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-gray-700 hover:border-orange-200 hover:bg-orange-50 text-amber-200 hover:text-amber-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm" title="เอกสารอ้างอิง: MySQL"><img src="https://cdn.simpleicons.org/mysql/4479A1" alt="" width="18" height="18" class="shrink-0 rounded-sm" loading="lazy" decoding="async" title="MySQL" /><span class="min-w-0">MySQL</span></a></div></div>
+    </div>
+    <div class="grid gap-2 border-b border-gray-100 py-3 sm:grid-cols-[9rem_1fr] sm:items-center sm:gap-6">
+      <h3 class="text-sm font-semibold text-gray-900">เครื่องมือ</h3>
+      <div class="min-w-0"><div class="flex flex-wrap gap-2"><a href="https://git-scm.com/doc" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-gray-700 hover:border-orange-200 hover:bg-orange-50 text-amber-200 hover:text-amber-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm" title="เอกสารอ้างอิง: Git"><img src="https://cdn.simpleicons.org/git/F05032" alt="" width="18" height="18" class="shrink-0 rounded-sm" loading="lazy" decoding="async" title="Git" /><span class="min-w-0">Git</span></a></div></div>
+    </div>
+    <div class="grid gap-2 border-b border-gray-100 py-3 sm:grid-cols-[9rem_1fr] sm:items-center sm:gap-6">
+      <h3 class="text-sm font-semibold text-gray-900">Salesforce</h3>
+      <div class="min-w-0"><div class="flex flex-wrap gap-2"><a href="https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-gray-700 hover:border-orange-200 hover:bg-orange-50 text-amber-200 hover:text-amber-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm" title="เอกสารอ้างอิง: Apex"><img src="icons/apex.png" alt="" width="18" height="18" class="shrink-0 rounded-sm bg-white/90 object-contain" loading="lazy" decoding="async" title="Apex" /><span class="min-w-0">Apex</span></a><a href="https://developer.salesforce.com/docs/platform/lwc/guide" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-gray-700 hover:border-orange-200 hover:bg-orange-50 text-amber-200 hover:text-amber-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm" title="เอกสารอ้างอิง: Lightning Web Components (LWC)"><img src="icons/lwc.png" alt="" width="18" height="18" class="shrink-0 rounded-sm bg-white/90 object-contain" loading="lazy" decoding="async" title="Lightning Web Components (LWC)" /><span class="min-w-0">Lightning Web Components (LWC)</span></a></div></div>
+    </div>
+          
+    <div class="grid gap-2 border-b border-gray-100 py-3 sm:grid-cols-[9rem_1fr] sm:items-center sm:gap-6">
+      <h3 class="text-sm font-semibold text-gray-900">ภาษา</h3>
+      <div class="min-w-0"><p class="text-sm text-gray-600">ไทย — ภาษาแม่ · อังกฤษ — ปานกลาง</p></div>
+    </div>
+        </div>
+      </section>
+      
+      <section id="education" class="scroll-mt-36 sm:scroll-mt-32 space-y-6">
+        <h2 class="border-b border-gray-200 pb-3 text-xl font-bold text-gray-900 sm:text-2xl">การศึกษา</h2>
+        <ul class="grid gap-4 sm:grid-cols-2">
+    <li class="rounded-xl border border-gray-200 bg-white p-4 shadow-sm">
+      <p class="font-semibold text-gray-900">มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าพระนครเหนือ</p>
+      <p class="mt-1 text-sm font-medium text-orange-600">วท.บ. เทคโนโลยีสารสนเทศ</p>
+      <p class="mt-2 text-sm text-gray-500">2562 – 2566</p>
+    </li>
+    <li class="rounded-xl border border-gray-200 bg-white p-4 shadow-sm">
+      <p class="font-semibold text-gray-900">โรงเรียนศึกษานารี (วัฒนานุปถัมภ์)</p>
+      <p class="mt-1 text-sm font-medium text-orange-600">ห้องเรียนวิทย์-คณิต</p>
+      <p class="mt-2 text-sm text-gray-500">2556 – 2562</p>
+    </li></ul>
+      </section>
+      
+      <section id="about" class="scroll-mt-36 sm:scroll-mt-32 rounded-2xl border border-gray-200 bg-white p-6 shadow-sm sm:p-8">
+        <h2 class="text-xl font-bold text-gray-900 sm:text-2xl">เกี่ยวกับ</h2>
+        <p class="mt-4 leading-relaxed text-gray-600">นักพัฒนา Full Stack ประสบการณ์ 3 ปี พัฒนาเว็บแอปพลิเคชัน ฝั่งหน้าเว็บใช้ Angular และ LWC ฝั่งหลังบ้านใช้ Java Spring Boot และ Apex (Salesforce) รวม triggers และ scheduled jobs พัฒนา RESTful API เชื่อม ThaID (OAuth 2.0) ปรับปรุง SQL ที่ช้า และสร้างรายงานด้วย JasperSoft มีประสบการณ์ระบบสุขภาพและ Salesforce เข้าร่วมประชุมลูกค้า และทำงานแบบ Agile เขียนโค้ดที่สะอาดและปลอดภัย</p>
+      </section>
+      
+      <section id="study" class="scroll-mt-36 sm:scroll-mt-32 space-y-6">
+        <h2 class="border-b border-gray-200 pb-3 text-xl font-bold text-gray-900 sm:text-2xl">เรียนเพิ่ม</h2>
+        <article class="rounded-xl border border-gray-200 bg-white p-4 shadow-sm">
+          <h3 class="text-sm font-semibold text-gray-900"><a href="https://microservices.io/" target="_blank" rel="noopener noreferrer" class="text-amber-300 hover:text-amber-100 underline-offset-2 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm">Microservices</a></h3>
+          <p class="mt-2 text-sm text-gray-600">กำลังจะเรียนเพิ่มเติม</p>
+        </article>
+      </section>
+    </main>
+
+    
+    <footer class="mt-8 border-t border-gray-200 bg-white">
+      <div class="mx-auto grid max-w-6xl gap-8 px-4 py-10 text-sm sm:grid-cols-3 sm:px-6">
+        <div>
+          <p class="font-bold text-orange-500">วรวิช แสนโม่</p>
+          <p class="mt-2 text-gray-600">Full Stack Developer</p>
+        </div>
+        <div class="space-y-2 text-gray-600">
+          <p class="font-semibold text-gray-900">ประสบการณ์</p>
+          <a class="block hover:text-orange-600" href="#experience">ประสบการณ์ทำงาน</a>
+          <a class="block hover:text-orange-600" href="#skills">ทักษะ</a>
+        </div>
+        <div class="space-y-2 text-gray-600">
+          <p class="font-semibold text-gray-900">ติดต่อ</p>
+          <a class="block hover:text-orange-600" href="#contact">ติดต่อ</a>
+          <a class="block hover:text-orange-600" href="Voravit_Saenmo_Cv.pdf" download>ดาวน์โหลด CV</a>
+        </div>
+      </div>
+      <p class="border-t border-gray-100 py-4 text-center text-xs text-gray-500">© 2026 วรวิช แสนโม่</p>
+    </footer>
+    <button type="button" id="toTop" class="to-top" aria-label="กลับขึ้นบน">↑</button>
+  </div></div>
+    <template id="tpl-th"><div class="solar min-h-dvh">
+    <canvas id="stars" aria-hidden="true"></canvas>
+    <div id="preloader" role="status" aria-live="polite">
+      <p class="preloader__title">วรวิช แสนโม่</p>
+      <p id="preCount">000</p>
+      <p id="preStatus">กำลังขึ้น</p>
+      <button type="button" id="enterBtn">เข้าชม</button>
+    </div>
+    
+    <header class="sticky top-0 z-20 border-b border-amber-100/10 bg-[#0c0a09] shadow-sm">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="header-row flex flex-wrap items-center justify-between gap-3 py-3">
+          <a href="#hero" class="text-base font-semibold text-amber-300 sm:text-lg">วรวิช แสนโม่</a>
+          <div class="flex items-center gap-2">
+            <button type="button" data-lang-toggle class="rounded-md border border-amber-100/30 px-3 py-1.5 text-xs font-medium text-amber-50 hover:bg-amber-50/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-amber-300" aria-label="Switch to English">
+              EN
+            </button>
+            <a href="Voravit_Saenmo_Cv.pdf" download class="inline-flex items-center justify-center rounded-md bg-amber-500 px-4 py-2.5 text-sm font-semibold text-stone-950 shadow-sm hover:bg-amber-400 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-300">ดาวน์โหลด CV</a>
+          </div>
+        </div>
+        <nav class="flex flex-wrap items-center gap-x-4 gap-y-2 border-t border-amber-100/10 py-2.5 text-sm text-amber-50/80" aria-label="Primary">
+          <a class="hover:text-amber-200" href="#experience">ประสบการณ์</a>
+          <a class="hover:text-amber-200" href="#skills">ทักษะ</a>
+          <a class="hover:text-amber-200" href="#education">การศึกษา</a>
+          <a class="hover:text-amber-200" href="#about">เกี่ยวกับ</a>
+        </nav>
+      </div>
+    </header>
+    
+    <div id="contact" class="border-b border-amber-100/10 bg-black/30">
+      <div class="mx-auto flex max-w-6xl flex-wrap items-center gap-x-5 gap-y-2 px-4 py-2.5 text-sm sm:px-6">
+        <span class="font-semibold text-amber-50">ติดต่อ:</span>
+        <a href="tel:0955429345" class="text-amber-300 hover:text-amber-100 underline-offset-2 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm">095-542-9345</a>
+        <a href="mailto:voravit.saenmo@gmail.com" class="text-amber-300 hover:text-amber-100 underline-offset-2 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm max-w-full truncate sm:max-w-none sm:whitespace-normal">voravit.saenmo@gmail.com</a>
+        <a href="https://github.com/VORAVIT29" target="_blank" rel="noopener noreferrer" class="text-amber-300 hover:text-amber-100 underline-offset-2 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm hidden truncate sm:inline">github.com/VORAVIT29</a>
+      </div>
+    </div>
+
+    <main class="relative z-10 mx-auto max-w-6xl space-y-16 px-4 pb-8 pt-6 sm:px-6 sm:pb-12 sm:pt-8">
+      
+      <section id="hero" class="scroll-mt-36 sm:scroll-mt-32 relative grid items-center gap-8 overflow-hidden py-8 sm:grid-cols-2 sm:py-14">
+        <div class="relative z-10 max-w-xl space-y-4">
+          <p class="text-xs font-medium uppercase tracking-[0.2em] text-amber-200/80">Full Stack Developer</p>
+          <h1 class="text-4xl font-semibold tracking-tight text-amber-50 sm:text-6xl">วรวิช แสนโม่</h1>
+          <p class="text-amber-100/70">นนทบุรี, กรุงเทพฯ</p>
+          
+          <p class="flex flex-wrap gap-x-4 gap-y-1 pt-1 text-sm text-amber-100/80">
+            <a href="tel:0955429345" class="underline-offset-2 hover:text-amber-50 hover:underline">095-542-9345</a>
+            <a href="mailto:voravit.saenmo@gmail.com" class="underline-offset-2 hover:text-amber-50 hover:underline">voravit.saenmo@gmail.com</a>
+          </p>
+          <div class="flex flex-wrap gap-3 pt-2">
+            <a href="#experience" class="inline-flex items-center justify-center rounded-md bg-amber-500 px-4 py-2.5 text-sm font-semibold text-stone-950 shadow-sm hover:bg-amber-400 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-300">ดูประสบการณ์</a>
+            <a href="Voravit_Saenmo_Cv.pdf" download class="inline-flex items-center justify-center rounded-md border border-amber-200/40 bg-transparent px-4 py-2.5 text-sm font-medium text-amber-50 hover:bg-amber-50/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-300">ดาวน์โหลด CV</a>
+          </div>
+          <p class="text-xs uppercase tracking-widest text-amber-100/50">เลื่อนช้าๆ</p>
+        </div>
+        <div class="orrey" aria-label="หน้าแรก">
+          <div class="orrey-plane">
+            <div class="sun" title="วรวิช แสนโม่"></div>
+            
+        <div class="orbit" style="--i:0"></div>
+        <a class="planet-slot" style="--i:0;--r:50px;--start:14%" data-orbit href="#contact">
+          <span class="planet" style="--ball:#d7d2c8"></span>
+          <span class="planet-name">ติดต่อ</span>
+        </a>
+        <div class="orbit" style="--i:1"></div>
+        <a class="planet-slot" style="--i:1;--r:75px;--start:34%" data-orbit href="#about">
+          <span class="planet" style="--ball:#f3e2b8"></span>
+          <span class="planet-name">เกี่ยวกับ</span>
+        </a>
+        <div class="orbit" style="--i:2"></div>
+        <a class="planet-slot" style="--i:2;--r:100px;--start:54%" data-orbit href="#experience">
+          <span class="planet" style="--ball:#7eb6d6"></span>
+          <span class="planet-name">ประสบการณ์</span>
+        </a>
+        <div class="orbit" style="--i:3"></div>
+        <a class="planet-slot" style="--i:3;--r:125px;--start:74%" data-orbit href="#education">
+          <span class="planet" style="--ball:#e07a5f"></span>
+          <span class="planet-name">การศึกษา</span>
+        </a>
+        <div class="orbit" style="--i:4"></div>
+        <a class="planet-slot" style="--i:4;--r:150px;--start:94%" data-orbit href="#skills">
+          <span class="planet" style="--ball:#e8a317"></span>
+          <span class="planet-name">ทักษะ</span>
+        </a>
+          </div>
+        </div>
+      </section>
+      
+      <section id="experience" class="scroll-mt-36 sm:scroll-mt-32 space-y-6">
+        <div class="flex flex-wrap items-end justify-between gap-2 border-b border-gray-200 pb-3">
+          <h2 class="text-xl font-bold text-gray-900 sm:text-2xl">ประสบการณ์ทำงาน</h2>
+          <span class="text-sm text-gray-500">2 ตำแหน่ง</span>
+        </div>
+        <div class="space-y-4">
+    <article class="rounded-xl border border-gray-200 bg-white p-5 shadow-sm sm:p-6">
+      <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+        <h3 class="text-lg font-semibold text-gray-900"><a href="https://neonetwork-th.com/" target="_blank" rel="noopener noreferrer" class="text-amber-300 hover:text-amber-100 underline-offset-2 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm" title="เว็บไซต์บริษัท">บริษัท นีโอ เน็ตเวิร์ค จำกัด</a></h3>
+        <p class="text-sm font-medium text-orange-600">ส.ค. 2566 – พ.ย. 2569</p>
+      </div>
+      <p class="mt-1 text-sm text-gray-600">โปรแกรมเมอร์ (Full Stack Developer)</p>
+      <div class="mt-4">
+        <p class="mb-2 text-xs font-medium text-gray-700">เทคโนโลยี</p>
+        <div class="flex flex-wrap gap-2"><a href="https://angular.dev/overview" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-gray-700 hover:border-orange-200 hover:bg-orange-50 text-amber-200 hover:text-amber-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm" title="เอกสารอ้างอิง: Angular"><img src="https://cdn.simpleicons.org/angular/DD0031" alt="" width="18" height="18" class="shrink-0 rounded-sm" loading="lazy" decoding="async" title="Angular" /><span class="min-w-0">Angular</span></a><a href="https://spring.io/projects/spring-boot" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-gray-700 hover:border-orange-200 hover:bg-orange-50 text-amber-200 hover:text-amber-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm" title="เอกสารอ้างอิง: Java Spring Boot"><img src="https://cdn.simpleicons.org/springboot/6DB33F" alt="" width="18" height="18" class="shrink-0 rounded-sm" loading="lazy" decoding="async" title="Java Spring Boot" /><span class="min-w-0">Java Spring Boot</span></a><a href="https://dev.mysql.com/doc/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-gray-700 hover:border-orange-200 hover:bg-orange-50 text-amber-200 hover:text-amber-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm" title="เอกสารอ้างอิง: MySQL"><img src="https://cdn.simpleicons.org/mysql/4479A1" alt="" width="18" height="18" class="shrink-0 rounded-sm" loading="lazy" decoding="async" title="MySQL" /><span class="min-w-0">MySQL</span></a><a href="https://community.jaspersoft.com/documentation" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-gray-700 hover:border-orange-200 hover:bg-orange-50 text-amber-200 hover:text-amber-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm" title="เอกสารอ้างอิง: JasperSoft Report"><img src="icons/jaspersoft.png" alt="" width="18" height="18" class="shrink-0 rounded-sm bg-white/90 object-contain" loading="lazy" decoding="async" title="JasperSoft Report" /><span class="min-w-0">JasperSoft Report</span></a></div>
+      </div>
+      <ul class="mt-4 list-disc space-y-2 pl-5 text-sm leading-relaxed text-gray-600">
+        <li>ระบบ OPD — สร้างใหม่ทั้งระบบ 7 โมดูล (คัดกรอง นัดหมาย ปรึกษา ห้องแพทย์ ห้องพยาบาล แล็บ X-ray).</li><li>ระบบ IPD — ดูแลรักษาและพัฒนาฟีเจอร์ตามคำขอผู้ใช้.</li><li>ปรับปรุง SQL ที่ช้า แก้และป้องกันปัญหา N+1 จาก JPA lazy loading.</li><li>สร้างรายงานด้วย JasperSoft Report.</li><li>เพิ่มล็อกอิน ThaID (OAuth 2.0) ทั้ง Spring Boot และ Angular.</li><li>ฐานข้อมูล production: MySQL.</li>
+      </ul>
+    </article>
+    <article class="rounded-xl border border-gray-200 bg-white p-5 shadow-sm sm:p-6">
+      <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+        <h3 class="text-lg font-semibold text-gray-900"><a href="https://www.beryl8.com/en/home" target="_blank" rel="noopener noreferrer" class="text-amber-300 hover:text-amber-100 underline-offset-2 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm" title="เว็บไซต์บริษัท">บริษัท เบริล 8 พลัส จำกัด</a></h3>
+        <p class="text-sm font-medium text-orange-600">ธ.ค. 2565 – พ.ค. 2566</p>
+      </div>
+      <p class="mt-1 text-sm text-gray-600">นักพัฒนาโปรแกรม (ฝึกงาน)</p>
+      <div class="mt-4">
+        <p class="mb-2 text-xs font-medium text-gray-700">เทคโนโลยี</p>
+        <div class="flex flex-wrap gap-2"><a href="https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-gray-700 hover:border-orange-200 hover:bg-orange-50 text-amber-200 hover:text-amber-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm" title="เอกสารอ้างอิง: Apex"><img src="icons/apex.png" alt="" width="18" height="18" class="shrink-0 rounded-sm bg-white/90 object-contain" loading="lazy" decoding="async" title="Apex" /><span class="min-w-0">Apex</span></a><a href="https://developer.salesforce.com/docs/platform/lwc/guide" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-gray-700 hover:border-orange-200 hover:bg-orange-50 text-amber-200 hover:text-amber-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm" title="เอกสารอ้างอิง: Lightning Web Components (LWC)"><img src="icons/lwc.png" alt="" width="18" height="18" class="shrink-0 rounded-sm bg-white/90 object-contain" loading="lazy" decoding="async" title="Lightning Web Components (LWC)" /><span class="min-w-0">Lightning Web Components (LWC)</span></a><a href="https://developer.salesforce.com/docs/atlas.en-us.soql_sosl.meta/soql_sosl/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-gray-700 hover:border-orange-200 hover:bg-orange-50 text-amber-200 hover:text-amber-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm" title="เอกสารอ้างอิง: SOQL"><img src="icons/soql.png" alt="" width="18" height="18" class="shrink-0 rounded-sm bg-white/90 object-contain" loading="lazy" decoding="async" title="SOQL" /><span class="min-w-0">SOQL</span></a><a href="https://www.salesforce.com/products/platform/overview/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-gray-700 hover:border-orange-200 hover:bg-orange-50 text-amber-200 hover:text-amber-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm" title="เอกสารอ้างอิง: Salesforce no-code"><img src="https://cdn.simpleicons.org/salesforce/00A1E0" alt="" width="18" height="18" class="shrink-0 rounded-sm" loading="lazy" decoding="async" title="Salesforce no-code" /><span class="min-w-0">Salesforce no-code</span></a></div>
+      </div>
+      <ul class="mt-4 list-disc space-y-2 pl-5 text-sm leading-relaxed text-gray-600">
+        <li>เข้าร่วมประชุมลูกค้าเพื่อเก็บความต้องการ.</li><li>ออกแบบฟอร์มกรอกข้อมูลบน Salesforce (no-code และ LWC).</li><li>Apex triggers และ scheduled jobs สำหรับงานอัตโนมัติ.</li><li>สร้าง component กรอกข้อมูล แก้บั๊ก filter ในรายงาน.</li><li>ปฏิบัติตาม secure coding และมาตรฐาน Apex testing.</li><li>ทำงานในทีมแบบ Agile.</li>
+      </ul>
+    </article></div>
+      </section>
+      
+      <section id="skills" class="scroll-mt-36 sm:scroll-mt-32 space-y-6">
+        <h2 class="border-b border-gray-200 pb-3 text-xl font-bold text-gray-900 sm:text-2xl">ทักษะ</h2>
+        <div class="rounded-xl border border-gray-200 bg-white px-4 shadow-sm sm:px-6">
+          
+    <div class="grid gap-2 border-b border-gray-100 py-3 sm:grid-cols-[9rem_1fr] sm:items-center sm:gap-6">
+      <h3 class="text-sm font-semibold text-gray-900">Frontend</h3>
+      <div class="min-w-0"><div class="flex flex-wrap gap-2"><a href="https://angular.dev/overview" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-gray-700 hover:border-orange-200 hover:bg-orange-50 text-amber-200 hover:text-amber-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm" title="เอกสารอ้างอิง: Angular"><img src="https://cdn.simpleicons.org/angular/DD0031" alt="" width="18" height="18" class="shrink-0 rounded-sm" loading="lazy" decoding="async" title="Angular" /><span class="min-w-0">Angular</span></a><a href="https://www.typescriptlang.org/docs/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-gray-700 hover:border-orange-200 hover:bg-orange-50 text-amber-200 hover:text-amber-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm" title="เอกสารอ้างอิง: TypeScript"><img src="https://cdn.simpleicons.org/typescript/3178C6" alt="" width="18" height="18" class="shrink-0 rounded-sm" loading="lazy" decoding="async" title="TypeScript" /><span class="min-w-0">TypeScript</span></a><a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-gray-700 hover:border-orange-200 hover:bg-orange-50 text-amber-200 hover:text-amber-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm" title="เอกสารอ้างอิง: HTML"><img src="https://cdn.simpleicons.org/html5/E34F26" alt="" width="18" height="18" class="shrink-0 rounded-sm" loading="lazy" decoding="async" title="HTML" /><span class="min-w-0">HTML</span></a><a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-gray-700 hover:border-orange-200 hover:bg-orange-50 text-amber-200 hover:text-amber-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm" title="เอกสารอ้างอิง: CSS"><img src="https://cdn.simpleicons.org/css3/1572B6" alt="" width="18" height="18" class="shrink-0 rounded-sm" loading="lazy" decoding="async" title="CSS" /><span class="min-w-0">CSS</span></a></div></div>
+    </div>
+    <div class="grid gap-2 border-b border-gray-100 py-3 sm:grid-cols-[9rem_1fr] sm:items-center sm:gap-6">
+      <h3 class="text-sm font-semibold text-gray-900">Backend</h3>
+      <div class="min-w-0"><div class="flex flex-wrap gap-2"><a href="https://developer.mozilla.org/en-US/docs/Glossary/REST" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-gray-700 hover:border-orange-200 hover:bg-orange-50 text-amber-200 hover:text-amber-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm" title="เอกสารอ้างอิง: RESTful API"><img src="https://cdn.simpleicons.org/openapiinitiative/6BA539" alt="" width="18" height="18" class="shrink-0 rounded-sm" loading="lazy" decoding="async" title="RESTful API" /><span class="min-w-0">RESTful API</span></a><a href="https://spring.io/projects/spring-boot" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-gray-700 hover:border-orange-200 hover:bg-orange-50 text-amber-200 hover:text-amber-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm" title="เอกสารอ้างอิง: Java (Spring Boot)"><img src="https://cdn.simpleicons.org/springboot/6DB33F" alt="" width="18" height="18" class="shrink-0 rounded-sm" loading="lazy" decoding="async" title="Java (Spring Boot)" /><span class="min-w-0">Java (Spring Boot)</span></a><a href="https://community.jaspersoft.com/documentation" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-gray-700 hover:border-orange-200 hover:bg-orange-50 text-amber-200 hover:text-amber-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm" title="เอกสารอ้างอิง: JasperSoft Report"><img src="icons/jaspersoft.png" alt="" width="18" height="18" class="shrink-0 rounded-sm bg-white/90 object-contain" loading="lazy" decoding="async" title="JasperSoft Report" /><span class="min-w-0">JasperSoft Report</span></a><a href="https://hibernate.org/orm/documentation/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-gray-700 hover:border-orange-200 hover:bg-orange-50 text-amber-200 hover:text-amber-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm" title="เอกสารอ้างอิง: JPA/Hibernate"><img src="https://cdn.simpleicons.org/hibernate/59666C" alt="" width="18" height="18" class="shrink-0 rounded-sm" loading="lazy" decoding="async" title="JPA/Hibernate" /><span class="min-w-0">JPA/Hibernate</span></a></div></div>
+    </div>
+    <div class="grid gap-2 border-b border-gray-100 py-3 sm:grid-cols-[9rem_1fr] sm:items-center sm:gap-6">
+      <h3 class="text-sm font-semibold text-gray-900">ฐานข้อมูล</h3>
+      <div class="min-w-0"><div class="flex flex-wrap gap-2"><a href="https://dev.mysql.com/doc/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-gray-700 hover:border-orange-200 hover:bg-orange-50 text-amber-200 hover:text-amber-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm" title="เอกสารอ้างอิง: MySQL"><img src="https://cdn.simpleicons.org/mysql/4479A1" alt="" width="18" height="18" class="shrink-0 rounded-sm" loading="lazy" decoding="async" title="MySQL" /><span class="min-w-0">MySQL</span></a></div></div>
+    </div>
+    <div class="grid gap-2 border-b border-gray-100 py-3 sm:grid-cols-[9rem_1fr] sm:items-center sm:gap-6">
+      <h3 class="text-sm font-semibold text-gray-900">เครื่องมือ</h3>
+      <div class="min-w-0"><div class="flex flex-wrap gap-2"><a href="https://git-scm.com/doc" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-gray-700 hover:border-orange-200 hover:bg-orange-50 text-amber-200 hover:text-amber-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm" title="เอกสารอ้างอิง: Git"><img src="https://cdn.simpleicons.org/git/F05032" alt="" width="18" height="18" class="shrink-0 rounded-sm" loading="lazy" decoding="async" title="Git" /><span class="min-w-0">Git</span></a></div></div>
+    </div>
+    <div class="grid gap-2 border-b border-gray-100 py-3 sm:grid-cols-[9rem_1fr] sm:items-center sm:gap-6">
+      <h3 class="text-sm font-semibold text-gray-900">Salesforce</h3>
+      <div class="min-w-0"><div class="flex flex-wrap gap-2"><a href="https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-gray-700 hover:border-orange-200 hover:bg-orange-50 text-amber-200 hover:text-amber-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm" title="เอกสารอ้างอิง: Apex"><img src="icons/apex.png" alt="" width="18" height="18" class="shrink-0 rounded-sm bg-white/90 object-contain" loading="lazy" decoding="async" title="Apex" /><span class="min-w-0">Apex</span></a><a href="https://developer.salesforce.com/docs/platform/lwc/guide" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-gray-700 hover:border-orange-200 hover:bg-orange-50 text-amber-200 hover:text-amber-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm" title="เอกสารอ้างอิง: Lightning Web Components (LWC)"><img src="icons/lwc.png" alt="" width="18" height="18" class="shrink-0 rounded-sm bg-white/90 object-contain" loading="lazy" decoding="async" title="Lightning Web Components (LWC)" /><span class="min-w-0">Lightning Web Components (LWC)</span></a></div></div>
+    </div>
+          
+    <div class="grid gap-2 border-b border-gray-100 py-3 sm:grid-cols-[9rem_1fr] sm:items-center sm:gap-6">
+      <h3 class="text-sm font-semibold text-gray-900">ภาษา</h3>
+      <div class="min-w-0"><p class="text-sm text-gray-600">ไทย — ภาษาแม่ · อังกฤษ — ปานกลาง</p></div>
+    </div>
+        </div>
+      </section>
+      
+      <section id="education" class="scroll-mt-36 sm:scroll-mt-32 space-y-6">
+        <h2 class="border-b border-gray-200 pb-3 text-xl font-bold text-gray-900 sm:text-2xl">การศึกษา</h2>
+        <ul class="grid gap-4 sm:grid-cols-2">
+    <li class="rounded-xl border border-gray-200 bg-white p-4 shadow-sm">
+      <p class="font-semibold text-gray-900">มหาวิทยาลัยเทคโนโลยีพระจอมเกล้าพระนครเหนือ</p>
+      <p class="mt-1 text-sm font-medium text-orange-600">วท.บ. เทคโนโลยีสารสนเทศ</p>
+      <p class="mt-2 text-sm text-gray-500">2562 – 2566</p>
+    </li>
+    <li class="rounded-xl border border-gray-200 bg-white p-4 shadow-sm">
+      <p class="font-semibold text-gray-900">โรงเรียนศึกษานารี (วัฒนานุปถัมภ์)</p>
+      <p class="mt-1 text-sm font-medium text-orange-600">ห้องเรียนวิทย์-คณิต</p>
+      <p class="mt-2 text-sm text-gray-500">2556 – 2562</p>
+    </li></ul>
+      </section>
+      
+      <section id="about" class="scroll-mt-36 sm:scroll-mt-32 rounded-2xl border border-gray-200 bg-white p-6 shadow-sm sm:p-8">
+        <h2 class="text-xl font-bold text-gray-900 sm:text-2xl">เกี่ยวกับ</h2>
+        <p class="mt-4 leading-relaxed text-gray-600">นักพัฒนา Full Stack ประสบการณ์ 3 ปี พัฒนาเว็บแอปพลิเคชัน ฝั่งหน้าเว็บใช้ Angular และ LWC ฝั่งหลังบ้านใช้ Java Spring Boot และ Apex (Salesforce) รวม triggers และ scheduled jobs พัฒนา RESTful API เชื่อม ThaID (OAuth 2.0) ปรับปรุง SQL ที่ช้า และสร้างรายงานด้วย JasperSoft มีประสบการณ์ระบบสุขภาพและ Salesforce เข้าร่วมประชุมลูกค้า และทำงานแบบ Agile เขียนโค้ดที่สะอาดและปลอดภัย</p>
+      </section>
+      
+      <section id="study" class="scroll-mt-36 sm:scroll-mt-32 space-y-6">
+        <h2 class="border-b border-gray-200 pb-3 text-xl font-bold text-gray-900 sm:text-2xl">เรียนเพิ่ม</h2>
+        <article class="rounded-xl border border-gray-200 bg-white p-4 shadow-sm">
+          <h3 class="text-sm font-semibold text-gray-900"><a href="https://microservices.io/" target="_blank" rel="noopener noreferrer" class="text-amber-300 hover:text-amber-100 underline-offset-2 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm">Microservices</a></h3>
+          <p class="mt-2 text-sm text-gray-600">กำลังจะเรียนเพิ่มเติม</p>
+        </article>
+      </section>
+    </main>
+
+    
+    <footer class="mt-8 border-t border-gray-200 bg-white">
+      <div class="mx-auto grid max-w-6xl gap-8 px-4 py-10 text-sm sm:grid-cols-3 sm:px-6">
+        <div>
+          <p class="font-bold text-orange-500">วรวิช แสนโม่</p>
+          <p class="mt-2 text-gray-600">Full Stack Developer</p>
+        </div>
+        <div class="space-y-2 text-gray-600">
+          <p class="font-semibold text-gray-900">ประสบการณ์</p>
+          <a class="block hover:text-orange-600" href="#experience">ประสบการณ์ทำงาน</a>
+          <a class="block hover:text-orange-600" href="#skills">ทักษะ</a>
+        </div>
+        <div class="space-y-2 text-gray-600">
+          <p class="font-semibold text-gray-900">ติดต่อ</p>
+          <a class="block hover:text-orange-600" href="#contact">ติดต่อ</a>
+          <a class="block hover:text-orange-600" href="Voravit_Saenmo_Cv.pdf" download>ดาวน์โหลด CV</a>
+        </div>
+      </div>
+      <p class="border-t border-gray-100 py-4 text-center text-xs text-gray-500">© 2026 วรวิช แสนโม่</p>
+    </footer>
+    <button type="button" id="toTop" class="to-top" aria-label="กลับขึ้นบน">↑</button>
+  </div></template>
+    <template id="tpl-en"><div class="solar min-h-dvh">
+    <canvas id="stars" aria-hidden="true"></canvas>
+    <div id="preloader" role="status" aria-live="polite">
+      <p class="preloader__title">Voravit Saenmo</p>
+      <p id="preCount">000</p>
+      <p id="preStatus">Rising</p>
+      <button type="button" id="enterBtn">Enter</button>
+    </div>
+    
+    <header class="sticky top-0 z-20 border-b border-amber-100/10 bg-[#0c0a09] shadow-sm">
+      <div class="mx-auto max-w-6xl px-4 sm:px-6">
+        <div class="header-row flex flex-wrap items-center justify-between gap-3 py-3">
+          <a href="#hero" class="text-base font-semibold text-amber-300 sm:text-lg">Voravit Saenmo</a>
+          <div class="flex items-center gap-2">
+            <button type="button" data-lang-toggle class="rounded-md border border-amber-100/30 px-3 py-1.5 text-xs font-medium text-amber-50 hover:bg-amber-50/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-amber-300" aria-label="Switch to Thai">
+              TH
+            </button>
+            <a href="Voravit_Saenmo_Cv.pdf" download class="inline-flex items-center justify-center rounded-md bg-amber-500 px-4 py-2.5 text-sm font-semibold text-stone-950 shadow-sm hover:bg-amber-400 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-300">Download CV</a>
+          </div>
+        </div>
+        <nav class="flex flex-wrap items-center gap-x-4 gap-y-2 border-t border-amber-100/10 py-2.5 text-sm text-amber-50/80" aria-label="Primary">
+          <a class="hover:text-amber-200" href="#experience">Experience</a>
+          <a class="hover:text-amber-200" href="#skills">Skills</a>
+          <a class="hover:text-amber-200" href="#education">Education</a>
+          <a class="hover:text-amber-200" href="#about">About</a>
+        </nav>
+      </div>
+    </header>
+    
+    <div id="contact" class="border-b border-amber-100/10 bg-black/30">
+      <div class="mx-auto flex max-w-6xl flex-wrap items-center gap-x-5 gap-y-2 px-4 py-2.5 text-sm sm:px-6">
+        <span class="font-semibold text-amber-50">Contact:</span>
+        <a href="tel:0955429345" class="text-amber-300 hover:text-amber-100 underline-offset-2 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm">095-542-9345</a>
+        <a href="mailto:voravit.saenmo@gmail.com" class="text-amber-300 hover:text-amber-100 underline-offset-2 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm max-w-full truncate sm:max-w-none sm:whitespace-normal">voravit.saenmo@gmail.com</a>
+        <a href="https://github.com/VORAVIT29" target="_blank" rel="noopener noreferrer" class="text-amber-300 hover:text-amber-100 underline-offset-2 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm hidden truncate sm:inline">github.com/VORAVIT29</a>
+      </div>
+    </div>
+
+    <main class="relative z-10 mx-auto max-w-6xl space-y-16 px-4 pb-8 pt-6 sm:px-6 sm:pb-12 sm:pt-8">
+      
+      <section id="hero" class="scroll-mt-36 sm:scroll-mt-32 relative grid items-center gap-8 overflow-hidden py-8 sm:grid-cols-2 sm:py-14">
+        <div class="relative z-10 max-w-xl space-y-4">
+          <p class="text-xs font-medium uppercase tracking-[0.2em] text-amber-200/80">Full Stack Developer</p>
+          <h1 class="text-4xl font-semibold tracking-tight text-amber-50 sm:text-6xl">Voravit Saenmo</h1>
+          <p class="text-amber-100/70">Nonthaburi, Bangkok</p>
+          
+          <p class="flex flex-wrap gap-x-4 gap-y-1 pt-1 text-sm text-amber-100/80">
+            <a href="tel:0955429345" class="underline-offset-2 hover:text-amber-50 hover:underline">095-542-9345</a>
+            <a href="mailto:voravit.saenmo@gmail.com" class="underline-offset-2 hover:text-amber-50 hover:underline">voravit.saenmo@gmail.com</a>
+          </p>
+          <div class="flex flex-wrap gap-3 pt-2">
+            <a href="#experience" class="inline-flex items-center justify-center rounded-md bg-amber-500 px-4 py-2.5 text-sm font-semibold text-stone-950 shadow-sm hover:bg-amber-400 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-300">View experience</a>
+            <a href="Voravit_Saenmo_Cv.pdf" download class="inline-flex items-center justify-center rounded-md border border-amber-200/40 bg-transparent px-4 py-2.5 text-sm font-medium text-amber-50 hover:bg-amber-50/10 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-300">Download CV</a>
+          </div>
+          <p class="text-xs uppercase tracking-widest text-amber-100/50">Scroll slowly.</p>
+        </div>
+        <div class="orrey" aria-label="Home">
+          <div class="orrey-plane">
+            <div class="sun" title="Voravit Saenmo"></div>
+            
+        <div class="orbit" style="--i:0"></div>
+        <a class="planet-slot" style="--i:0;--r:50px;--start:44%" data-orbit href="#contact">
+          <span class="planet" style="--ball:#d7d2c8"></span>
+          <span class="planet-name">Contact</span>
+        </a>
+        <div class="orbit" style="--i:1"></div>
+        <a class="planet-slot" style="--i:1;--r:75px;--start:64%" data-orbit href="#about">
+          <span class="planet" style="--ball:#f3e2b8"></span>
+          <span class="planet-name">About</span>
+        </a>
+        <div class="orbit" style="--i:2"></div>
+        <a class="planet-slot" style="--i:2;--r:100px;--start:84%" data-orbit href="#experience">
+          <span class="planet" style="--ball:#7eb6d6"></span>
+          <span class="planet-name">Experience</span>
+        </a>
+        <div class="orbit" style="--i:3"></div>
+        <a class="planet-slot" style="--i:3;--r:125px;--start:4%" data-orbit href="#education">
+          <span class="planet" style="--ball:#e07a5f"></span>
+          <span class="planet-name">Education</span>
+        </a>
+        <div class="orbit" style="--i:4"></div>
+        <a class="planet-slot" style="--i:4;--r:150px;--start:24%" data-orbit href="#skills">
+          <span class="planet" style="--ball:#e8a317"></span>
+          <span class="planet-name">Skills</span>
+        </a>
+          </div>
+        </div>
+      </section>
+      
+      <section id="experience" class="scroll-mt-36 sm:scroll-mt-32 space-y-6">
+        <div class="flex flex-wrap items-end justify-between gap-2 border-b border-gray-200 pb-3">
+          <h2 class="text-xl font-bold text-gray-900 sm:text-2xl">Work experience</h2>
+          <span class="text-sm text-gray-500">2 positions</span>
+        </div>
+        <div class="space-y-4">
+    <article class="rounded-xl border border-gray-200 bg-white p-5 shadow-sm sm:p-6">
+      <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+        <h3 class="text-lg font-semibold text-gray-900"><a href="https://neonetwork-th.com/" target="_blank" rel="noopener noreferrer" class="text-amber-300 hover:text-amber-100 underline-offset-2 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm" title="Company website">NEO NETWORK CO., LTD.</a></h3>
+        <p class="text-sm font-medium text-orange-600">Aug 2023 – Nov 2026</p>
+      </div>
+      <p class="mt-1 text-sm text-gray-600">Programmer (Full Stack Developer)</p>
+      <div class="mt-4">
+        <p class="mb-2 text-xs font-medium text-gray-700">Tech stack</p>
+        <div class="flex flex-wrap gap-2"><a href="https://angular.dev/overview" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-gray-700 hover:border-orange-200 hover:bg-orange-50 text-amber-200 hover:text-amber-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm" title="Documentation: Angular"><img src="https://cdn.simpleicons.org/angular/DD0031" alt="" width="18" height="18" class="shrink-0 rounded-sm" loading="lazy" decoding="async" title="Angular" /><span class="min-w-0">Angular</span></a><a href="https://spring.io/projects/spring-boot" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-gray-700 hover:border-orange-200 hover:bg-orange-50 text-amber-200 hover:text-amber-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm" title="Documentation: Java Spring Boot"><img src="https://cdn.simpleicons.org/springboot/6DB33F" alt="" width="18" height="18" class="shrink-0 rounded-sm" loading="lazy" decoding="async" title="Java Spring Boot" /><span class="min-w-0">Java Spring Boot</span></a><a href="https://dev.mysql.com/doc/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-gray-700 hover:border-orange-200 hover:bg-orange-50 text-amber-200 hover:text-amber-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm" title="Documentation: MySQL"><img src="https://cdn.simpleicons.org/mysql/4479A1" alt="" width="18" height="18" class="shrink-0 rounded-sm" loading="lazy" decoding="async" title="MySQL" /><span class="min-w-0">MySQL</span></a><a href="https://community.jaspersoft.com/documentation" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-gray-700 hover:border-orange-200 hover:bg-orange-50 text-amber-200 hover:text-amber-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm" title="Documentation: JasperSoft Report"><img src="icons/jaspersoft.png" alt="" width="18" height="18" class="shrink-0 rounded-sm bg-white/90 object-contain" loading="lazy" decoding="async" title="JasperSoft Report" /><span class="min-w-0">JasperSoft Report</span></a></div>
+      </div>
+      <ul class="mt-4 list-disc space-y-2 pl-5 text-sm leading-relaxed text-gray-600">
+        <li>OPD system — rebuilt from scratch: 7 modules (Triage, Appointments, Consult, Doctor room, Nurse room, Lab, X-ray).</li><li>IPD system — maintenance and new features from user requests.</li><li>Improved slow SQL queries; fixed and prevented N+1 from JPA lazy loading.</li><li>Built reports with JasperSoft Report.</li><li>Added ThaID login (OAuth 2.0) on Spring Boot and Angular.</li><li>Production database: MySQL.</li>
+      </ul>
+    </article>
+    <article class="rounded-xl border border-gray-200 bg-white p-5 shadow-sm sm:p-6">
+      <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
+        <h3 class="text-lg font-semibold text-gray-900"><a href="https://www.beryl8.com/en/home" target="_blank" rel="noopener noreferrer" class="text-amber-300 hover:text-amber-100 underline-offset-2 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm" title="Company website">BERYL 8 PLUS CO., LTD.</a></h3>
+        <p class="text-sm font-medium text-orange-600">Dec 2022 – May 2023</p>
+      </div>
+      <p class="mt-1 text-sm text-gray-600">Programmer Developer (Intern)</p>
+      <div class="mt-4">
+        <p class="mb-2 text-xs font-medium text-gray-700">Tech stack</p>
+        <div class="flex flex-wrap gap-2"><a href="https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-gray-700 hover:border-orange-200 hover:bg-orange-50 text-amber-200 hover:text-amber-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm" title="Documentation: Apex"><img src="icons/apex.png" alt="" width="18" height="18" class="shrink-0 rounded-sm bg-white/90 object-contain" loading="lazy" decoding="async" title="Apex" /><span class="min-w-0">Apex</span></a><a href="https://developer.salesforce.com/docs/platform/lwc/guide" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-gray-700 hover:border-orange-200 hover:bg-orange-50 text-amber-200 hover:text-amber-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm" title="Documentation: Lightning Web Components (LWC)"><img src="icons/lwc.png" alt="" width="18" height="18" class="shrink-0 rounded-sm bg-white/90 object-contain" loading="lazy" decoding="async" title="Lightning Web Components (LWC)" /><span class="min-w-0">Lightning Web Components (LWC)</span></a><a href="https://developer.salesforce.com/docs/atlas.en-us.soql_sosl.meta/soql_sosl/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-gray-700 hover:border-orange-200 hover:bg-orange-50 text-amber-200 hover:text-amber-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm" title="Documentation: SOQL"><img src="icons/soql.png" alt="" width="18" height="18" class="shrink-0 rounded-sm bg-white/90 object-contain" loading="lazy" decoding="async" title="SOQL" /><span class="min-w-0">SOQL</span></a><a href="https://www.salesforce.com/products/platform/overview/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-gray-700 hover:border-orange-200 hover:bg-orange-50 text-amber-200 hover:text-amber-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm" title="Documentation: Salesforce no-code tools"><img src="https://cdn.simpleicons.org/salesforce/00A1E0" alt="" width="18" height="18" class="shrink-0 rounded-sm" loading="lazy" decoding="async" title="Salesforce no-code tools" /><span class="min-w-0">Salesforce no-code tools</span></a></div>
+      </div>
+      <ul class="mt-4 list-disc space-y-2 pl-5 text-sm leading-relaxed text-gray-600">
+        <li>Joined client meetings to gather requirements.</li><li>Designed data-entry forms on Salesforce (no-code and LWC).</li><li>Apex triggers and scheduled jobs for automation.</li><li>Built a data-entry component; fixed a filter bug in a report.</li><li>Followed secure coding practices and Apex testing standards.</li><li>Worked in an Agile team.</li>
+      </ul>
+    </article></div>
+      </section>
+      
+      <section id="skills" class="scroll-mt-36 sm:scroll-mt-32 space-y-6">
+        <h2 class="border-b border-gray-200 pb-3 text-xl font-bold text-gray-900 sm:text-2xl">Skills</h2>
+        <div class="rounded-xl border border-gray-200 bg-white px-4 shadow-sm sm:px-6">
+          
+    <div class="grid gap-2 border-b border-gray-100 py-3 sm:grid-cols-[9rem_1fr] sm:items-center sm:gap-6">
+      <h3 class="text-sm font-semibold text-gray-900">Frontend</h3>
+      <div class="min-w-0"><div class="flex flex-wrap gap-2"><a href="https://angular.dev/overview" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-gray-700 hover:border-orange-200 hover:bg-orange-50 text-amber-200 hover:text-amber-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm" title="Documentation: Angular"><img src="https://cdn.simpleicons.org/angular/DD0031" alt="" width="18" height="18" class="shrink-0 rounded-sm" loading="lazy" decoding="async" title="Angular" /><span class="min-w-0">Angular</span></a><a href="https://www.typescriptlang.org/docs/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-gray-700 hover:border-orange-200 hover:bg-orange-50 text-amber-200 hover:text-amber-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm" title="Documentation: TypeScript"><img src="https://cdn.simpleicons.org/typescript/3178C6" alt="" width="18" height="18" class="shrink-0 rounded-sm" loading="lazy" decoding="async" title="TypeScript" /><span class="min-w-0">TypeScript</span></a><a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-gray-700 hover:border-orange-200 hover:bg-orange-50 text-amber-200 hover:text-amber-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm" title="Documentation: HTML"><img src="https://cdn.simpleicons.org/html5/E34F26" alt="" width="18" height="18" class="shrink-0 rounded-sm" loading="lazy" decoding="async" title="HTML" /><span class="min-w-0">HTML</span></a><a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-gray-700 hover:border-orange-200 hover:bg-orange-50 text-amber-200 hover:text-amber-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm" title="Documentation: CSS"><img src="https://cdn.simpleicons.org/css3/1572B6" alt="" width="18" height="18" class="shrink-0 rounded-sm" loading="lazy" decoding="async" title="CSS" /><span class="min-w-0">CSS</span></a></div></div>
+    </div>
+    <div class="grid gap-2 border-b border-gray-100 py-3 sm:grid-cols-[9rem_1fr] sm:items-center sm:gap-6">
+      <h3 class="text-sm font-semibold text-gray-900">Backend</h3>
+      <div class="min-w-0"><div class="flex flex-wrap gap-2"><a href="https://developer.mozilla.org/en-US/docs/Glossary/REST" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-gray-700 hover:border-orange-200 hover:bg-orange-50 text-amber-200 hover:text-amber-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm" title="Documentation: RESTful API"><img src="https://cdn.simpleicons.org/openapiinitiative/6BA539" alt="" width="18" height="18" class="shrink-0 rounded-sm" loading="lazy" decoding="async" title="RESTful API" /><span class="min-w-0">RESTful API</span></a><a href="https://spring.io/projects/spring-boot" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-gray-700 hover:border-orange-200 hover:bg-orange-50 text-amber-200 hover:text-amber-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm" title="Documentation: Java (Spring Boot)"><img src="https://cdn.simpleicons.org/springboot/6DB33F" alt="" width="18" height="18" class="shrink-0 rounded-sm" loading="lazy" decoding="async" title="Java (Spring Boot)" /><span class="min-w-0">Java (Spring Boot)</span></a><a href="https://community.jaspersoft.com/documentation" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-gray-700 hover:border-orange-200 hover:bg-orange-50 text-amber-200 hover:text-amber-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm" title="Documentation: JasperSoft Report"><img src="icons/jaspersoft.png" alt="" width="18" height="18" class="shrink-0 rounded-sm bg-white/90 object-contain" loading="lazy" decoding="async" title="JasperSoft Report" /><span class="min-w-0">JasperSoft Report</span></a><a href="https://hibernate.org/orm/documentation/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-gray-700 hover:border-orange-200 hover:bg-orange-50 text-amber-200 hover:text-amber-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm" title="Documentation: JPA/Hibernate"><img src="https://cdn.simpleicons.org/hibernate/59666C" alt="" width="18" height="18" class="shrink-0 rounded-sm" loading="lazy" decoding="async" title="JPA/Hibernate" /><span class="min-w-0">JPA/Hibernate</span></a></div></div>
+    </div>
+    <div class="grid gap-2 border-b border-gray-100 py-3 sm:grid-cols-[9rem_1fr] sm:items-center sm:gap-6">
+      <h3 class="text-sm font-semibold text-gray-900">Database</h3>
+      <div class="min-w-0"><div class="flex flex-wrap gap-2"><a href="https://dev.mysql.com/doc/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-gray-700 hover:border-orange-200 hover:bg-orange-50 text-amber-200 hover:text-amber-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm" title="Documentation: MySQL"><img src="https://cdn.simpleicons.org/mysql/4479A1" alt="" width="18" height="18" class="shrink-0 rounded-sm" loading="lazy" decoding="async" title="MySQL" /><span class="min-w-0">MySQL</span></a></div></div>
+    </div>
+    <div class="grid gap-2 border-b border-gray-100 py-3 sm:grid-cols-[9rem_1fr] sm:items-center sm:gap-6">
+      <h3 class="text-sm font-semibold text-gray-900">Tools</h3>
+      <div class="min-w-0"><div class="flex flex-wrap gap-2"><a href="https://git-scm.com/doc" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-gray-700 hover:border-orange-200 hover:bg-orange-50 text-amber-200 hover:text-amber-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm" title="Documentation: Git"><img src="https://cdn.simpleicons.org/git/F05032" alt="" width="18" height="18" class="shrink-0 rounded-sm" loading="lazy" decoding="async" title="Git" /><span class="min-w-0">Git</span></a></div></div>
+    </div>
+    <div class="grid gap-2 border-b border-gray-100 py-3 sm:grid-cols-[9rem_1fr] sm:items-center sm:gap-6">
+      <h3 class="text-sm font-semibold text-gray-900">Salesforce</h3>
+      <div class="min-w-0"><div class="flex flex-wrap gap-2"><a href="https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-gray-700 hover:border-orange-200 hover:bg-orange-50 text-amber-200 hover:text-amber-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm" title="Documentation: Apex"><img src="icons/apex.png" alt="" width="18" height="18" class="shrink-0 rounded-sm bg-white/90 object-contain" loading="lazy" decoding="async" title="Apex" /><span class="min-w-0">Apex</span></a><a href="https://developer.salesforce.com/docs/platform/lwc/guide" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-gray-50 px-2.5 py-1 text-xs font-medium text-gray-700 hover:border-orange-200 hover:bg-orange-50 text-amber-200 hover:text-amber-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm" title="Documentation: Lightning Web Components (LWC)"><img src="icons/lwc.png" alt="" width="18" height="18" class="shrink-0 rounded-sm bg-white/90 object-contain" loading="lazy" decoding="async" title="Lightning Web Components (LWC)" /><span class="min-w-0">Lightning Web Components (LWC)</span></a></div></div>
+    </div>
+          
+    <div class="grid gap-2 border-b border-gray-100 py-3 sm:grid-cols-[9rem_1fr] sm:items-center sm:gap-6">
+      <h3 class="text-sm font-semibold text-gray-900">Languages</h3>
+      <div class="min-w-0"><p class="text-sm text-gray-600">Thai — Native · English — Intermediate</p></div>
+    </div>
+        </div>
+      </section>
+      
+      <section id="education" class="scroll-mt-36 sm:scroll-mt-32 space-y-6">
+        <h2 class="border-b border-gray-200 pb-3 text-xl font-bold text-gray-900 sm:text-2xl">Education</h2>
+        <ul class="grid gap-4 sm:grid-cols-2">
+    <li class="rounded-xl border border-gray-200 bg-white p-4 shadow-sm">
+      <p class="font-semibold text-gray-900">King Mongkut's University of Technology North Bangkok</p>
+      <p class="mt-1 text-sm font-medium text-orange-600">Bachelor of Science in Information Technology</p>
+      <p class="mt-2 text-sm text-gray-500">2019 – 2023</p>
+    </li>
+    <li class="rounded-xl border border-gray-200 bg-white p-4 shadow-sm">
+      <p class="font-semibold text-gray-900">Seekan (Wattananunuppathum) school</p>
+      <p class="mt-1 text-sm font-medium text-orange-600">Sciences and Mathematics Program</p>
+      <p class="mt-2 text-sm text-gray-500">2013 – 2019</p>
+    </li></ul>
+      </section>
+      
+      <section id="about" class="scroll-mt-36 sm:scroll-mt-32 rounded-2xl border border-gray-200 bg-white p-6 shadow-sm sm:p-8">
+        <h2 class="text-xl font-bold text-gray-900 sm:text-2xl">About</h2>
+        <p class="mt-4 leading-relaxed text-gray-600">Full Stack Developer with 3 years of experience building web applications. I build frontend with Angular and LWC, and backend with Java Spring Boot and Apex (Salesforce), including triggers and scheduled jobs. I develop RESTful APIs, integrate ThaID login (OAuth 2.0), optimize slow SQL queries, and build reports with JasperSoft. Experience in healthcare and Salesforce systems, client meetings, and Agile teams. I write clean, secure code.</p>
+      </section>
+      
+      <section id="study" class="scroll-mt-36 sm:scroll-mt-32 space-y-6">
+        <h2 class="border-b border-gray-200 pb-3 text-xl font-bold text-gray-900 sm:text-2xl">Study</h2>
+        <article class="rounded-xl border border-gray-200 bg-white p-4 shadow-sm">
+          <h3 class="text-sm font-semibold text-gray-900"><a href="https://microservices.io/" target="_blank" rel="noopener noreferrer" class="text-amber-300 hover:text-amber-100 underline-offset-2 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400 rounded-sm">Microservices</a></h3>
+          <p class="mt-2 text-sm text-gray-600">Planning to study this next.</p>
+        </article>
+      </section>
+    </main>
+
+    
+    <footer class="mt-8 border-t border-gray-200 bg-white">
+      <div class="mx-auto grid max-w-6xl gap-8 px-4 py-10 text-sm sm:grid-cols-3 sm:px-6">
+        <div>
+          <p class="font-bold text-orange-500">Voravit Saenmo</p>
+          <p class="mt-2 text-gray-600">Full Stack Developer</p>
+        </div>
+        <div class="space-y-2 text-gray-600">
+          <p class="font-semibold text-gray-900">Experience</p>
+          <a class="block hover:text-orange-600" href="#experience">Work experience</a>
+          <a class="block hover:text-orange-600" href="#skills">Skills</a>
+        </div>
+        <div class="space-y-2 text-gray-600">
+          <p class="font-semibold text-gray-900">Contact</p>
+          <a class="block hover:text-orange-600" href="#contact">Contact</a>
+          <a class="block hover:text-orange-600" href="Voravit_Saenmo_Cv.pdf" download>Download CV</a>
+        </div>
+      </div>
+      <p class="border-t border-gray-100 py-4 text-center text-xs text-gray-500">© 2026 Voravit Saenmo</p>
+    </footer>
+    <button type="button" id="toTop" class="to-top" aria-label="Back to top">↑</button>
+  </div></template>
+    <script src="site.js"></script>
   </body>
 </html>
