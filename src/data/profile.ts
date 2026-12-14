@@ -1,4 +1,4 @@
-export const CV_PDF_PATH = "/Voravit_Saenmo_Cv.pdf";
+export const CV_PDF_PATH = `${import.meta.env.BASE_URL}Voravit_Saenmo_Cv.pdf`;
 
 export type Lang = "en" | "th";
 

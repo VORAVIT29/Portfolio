@@ -32,7 +32,7 @@ const TECH_META: Record<string, TechMeta> = {
   },
   "JasperSoft Report": {
     url: "https://community.jaspersoft.com/documentation",
-    img: "/icons/jaspersoft.png",
+    img: "icons/jaspersoft.png",
   },
   "JPA/Hibernate": {
     url: "https://hibernate.org/orm/documentation/",
@@ -43,15 +43,15 @@ const TECH_META: Record<string, TechMeta> = {
   Git: { url: "https://git-scm.com/doc", icon: "git", color: "F05032" },
   Apex: {
     url: "https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/",
-    img: "/icons/apex.png",
+    img: "icons/apex.png",
   },
   "Lightning Web Components (LWC)": {
     url: "https://developer.salesforce.com/docs/platform/lwc/guide",
-    img: "/icons/lwc.png",
+    img: "icons/lwc.png",
   },
   SOQL: {
     url: "https://developer.salesforce.com/docs/atlas.en-us.soql_sosl.meta/soql_sosl/",
-    img: "/icons/soql.png",
+    img: "icons/soql.png",
   },
   "Salesforce no-code tools": {
     url: "https://www.salesforce.com/products/platform/overview/",
@@ -81,7 +81,7 @@ function iconImgSized(name: string, size: number): string {
   const meta = TECH_META[name];
   const title = escapeHtml(name);
   if (meta?.img) {
-    return `<img src="${meta.img}" alt="" width="${size}" height="${size}" class="shrink-0 rounded-sm bg-white/90 object-contain" loading="lazy" decoding="async" title="${title}" />`;
+    return `<img src="${import.meta.env.BASE_URL}${meta.img}" alt="" width="${size}" height="${size}" class="shrink-0 rounded-sm bg-white/90 object-contain" loading="lazy" decoding="async" title="${title}" />`;
   }
   if (meta?.icon) {
     const color = meta.color ?? "666666";

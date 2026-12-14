@@ -54,6 +54,10 @@ app.addEventListener("click", (e) => {
 });
 
 document.documentElement.style.scrollBehavior = reduceMotion ? "auto" : "smooth";
+document.documentElement.style.setProperty(
+  "--cursor",
+  `url("${import.meta.env.BASE_URL}icons/cursor.png?v=3") 2 2, auto`,
+);
 
 mount();
 setLang(lang);

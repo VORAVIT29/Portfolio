@@ -230,5 +230,5 @@ body.is-loading {
 html,
 .solar,
 .solar * {
-  cursor: url("/icons/cursor.png?v=3") 2 2, auto;
+  cursor: var(--cursor, auto);
 }
