@@ -27,7 +27,7 @@ mount();
 
 function getLang() {
   const stored = localStorage.getItem(KEY);
-  return stored === "en" || stored === "th" ? stored : "th";
+  return stored === "en" || stored === "th" ? stored : "en";
 }
 
 function mount() {
